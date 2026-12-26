@@ -1,50 +1,60 @@
-<table width="100%" background="preview.gif" style="background-size: cover; background-position: center;">
-  <tr><td align="center" style="padding: 20px;">
-    
-<img src="hero-glow.svg" width="100%" style="mix-blend-mode: screen;">
+<!--
+  GitHub Profile README - muze66
+  整体结构与卡片风格参考 HengXin666 的 README，内容全部替换为 muze66 自己的信息。
+  排布：横幅 → 名片卡 → 自我介绍 → 敲代码动图 → 数据卡组（数据 / 走势 / 构成 / 时间线 / 最近更新）→ 技能图标 → 页脚。
+  设计说明：GitHub 会剥离 README 中的 style 属性与 table 背景图，
+  因此所有视觉元素（渐变、光晕、打字机动效、卡片）都内置在 SVG 中，
+  并支持 GitHub 浅色 / 深色主题自动切换。
+  数据卡片由 scripts/update_cards.py + .github/workflows/update-readme.yml 每日自动更新。
+-->
 
 <p align="center">
-  <a href="https://sunguoqi.com/">
-  https://readme-typing-svg.demolab.com/
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=3B82F6;36BCF7;FF5733;33FF57&center=true&vCenter=true&width=500&height=70&lines=println(%22Hello%2C%20World%22);console.log(%22Hello%22);System.out.println(%22World%22);print(%22Hello%20World%22)" />
-</a></p>
+  <img src="hero-banner.svg" alt="System.out.println - Muze" width="100%" />
+</p>
 
+<p align="center">
+  <a href="https://github.com/muze66"><img src="./img/cards/hero.svg" width="792" alt="Muze 的主页" title="Muze 的主页" /></a>
+</p>
 
-<div align="center">
-  <!-- knock code pictures 敲代码的图片 -->
-  <img src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/coding.gif" /><br>
+## Hi, I'm Muze 👋
 
-  <!-- profile logo 个人资料徽标 -->
-  <div align="center">
-    <a href="https://juejin.cn/user/3257207932075799"><img src="https://img.shields.io/badge/Website-博客-blue" /></a>&emsp;
-    <a href="https://space.bilibili.com/23473180/"><img src="https://img.shields.io/badge/Bilibili-B站-ff69b4" /></a>&emsp;
-    <a href="https://blog.csdn.net/qq_35578171/"><img src="https://img.shields.io/badge/CSDN-论坛-c32136" /></a>&emsp;
-    <a href="https://www.zhihu.com/people/zhjunqiu"><img src="https://img.shields.io/badge/Zhihu-知乎-blue" /></a>&emsp;
-    <a href="https://juejin.cn/user/3257207932075799"><img src="https://img.shields.io/badge/juejin-掘金-007FFF" /></a>&emsp;
-    <a href="https://cloud.tencent.com/developer/user/9782163/activities"><img src="https://img.shields.io/badge/tencentcloud-腾讯云-00A1E0?logo=tencentcloud&logoColor=white" /></a>&emsp;
-    <!-- visitor statistics logo 访问量统计徽标 -->
-    <img src="https://komarev.com/ghpvc/?username=Lorin-github&label=Views&color=0e75b6&style=flat" alt="访问量统计" />
-  </div>
-<p><b>Technology has the power to make the world a better place</b></p>
-</div>
-
-
-
-
-### <img width="180" height="25" src="https://glitch-art.vercel.app/api/simple?word=Hi%20I'm%20Muze&font=Doto" /> 👋
-
-<picture>
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=muze66&show_icons=true&icon_color=0366d6&bg_color=ffffff&hide_title=true&hide_border=true&include_all_commits=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&exclude_repo=ijkplayer,flv.js,DanmakuFlameMaster,ailab,MagicaSakura,boxing,overlord,gengine,discovery,GoogleTranslate,Weibo-Picture-Store"
-    align="right" />
-</picture>
 写代码是热爱，写到世界充满爱！
 
 <p align="center">
-  <a href="https://github.com/muze66/sponsors">
-    <img src="https://raw.githubusercontent.com/muze66/sponsors/main/sponsors.wide.svg" />
-  </a>
+  <img src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/coding.gif" alt="敲代码的动画" width="420" />
 </p>
 
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/muze66"><img src="cards-stats.svg" alt="muze66 的 GitHub 数据卡片" width="792" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/muze66"><img src="cards-activity.svg" alt="近 14 天 GitHub 走势" width="792" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/muze66?tab=repositories"><img src="cards-langs.svg" alt="语言 / 文件构成" width="792" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/muze66"><img src="cards-timeline.svg" alt="muze66 的 GitHub 时间线" width="792" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/muze66/muze66"><img src="cards-latest.svg" alt="最近更新" width="792" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/"><img src="img/skills/python.svg" width="34" alt="Python" title="Python" /></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/zh-CN/docs/Web/JavaScript"><img src="img/skills/javascript.svg" width="34" alt="JavaScript" title="JavaScript" /></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/zh-CN/docs/Web/HTML"><img src="img/skills/html5.svg" width="34" alt="HTML5" title="HTML5" /></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/zh-CN/docs/Web/CSS"><img src="img/skills/css.svg" width="34" alt="CSS" title="CSS" /></a>&nbsp;&nbsp;
+  <a href="https://www.markdownguide.org/"><img src="img/skills/markdown.svg" width="34" alt="Markdown" title="Markdown" /></a>&nbsp;&nbsp;
+  <a href="https://git-scm.com/"><img src="img/skills/git.svg" width="34" alt="Git" title="Git" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/features/actions"><img src="img/skills/githubactions.svg" width="34" alt="GitHub Actions" title="GitHub Actions" /></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/zh-CN/docs/Web/SVG"><img src="img/skills/svg.svg" width="34" alt="SVG" title="SVG" /></a>
+</p>
+
+<p align="center">
+  <sub>数据来自 GitHub · 每日自动更新</sub>
+</p>
